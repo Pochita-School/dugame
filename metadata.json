@@ -1,0 +1,6 @@
+{
+  "name": "레트로 두더지 잡기",
+  "description": "단일 index.html 파일로 구현한 레트로 픽셀 오락실 스타일 30초 두더지 잡기 게임",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
